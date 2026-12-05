@@ -1,2 +1,5 @@
-# speech-scribe-distributions
-Public Speech Scribe distribution packages. Licenses are included in each package.
+# Архивы Speech Scribe
+
+Публичное хранилище дистрибутивов моделей и GPU-пакетов для Speech Scribe.
+
+Выбирайте и устанавливайте пакеты через приложение. Старые версии сохранены для совместимости существующих загрузок.
